@@ -20,7 +20,7 @@ opt = meta["options"]
 ICON = {"low": "🟢 Low", "medium": "🟡 Medium", "high": "🔴 High"}
 
 st.title("🚗 Used Car Price Category Predictor")
-st.caption("Muhammad Hamza | BSAI51S25R036 | University of Sargodha | Submitted to Sir Usama")
+st.caption("Muhammad Hamza | University of Sargodha")
 c1, c2, c3 = st.columns(3)
 c1.metric("Model", "Random Forest")
 c2.metric("Test accuracy", str(meta["accuracy"]) + "%")
